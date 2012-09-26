@@ -1,5 +1,35 @@
-This app gives a graphical breakdown of the current work area and all the apps running in the current environment. Three separate views exist:
+This app gives a graphical breakdown of the current work area and all the apps running in the 
+current environment. You can find it on the Context Menu:
 
-* A view of the current work area. This shows the current Shot or Asset, the current Task etc. If you double click any of the items in the list, the system will open the Shotgun Detail page for that item.
-* A view of all the currently running apps, along with their version and description. Double clicking an app will launch the documentation page for that app.
-* A view of the currently loaded environment file and engine. This can be useful for debugging purposes.
+<center>
+![menu](images/menu.png) 
+</center>
+
+Three separate views exist:
+
+### Current Work Area
+
+<center>
+![screenshot](images/about1.png) 
+</center>
+
+This shows the current Shot or Asset, the current Task etc. If you double click any of 
+the items in the list, the system will open the Shotgun Detail page for that item.
+
+### Running Apps
+
+<center>
+![screenshot](images/about2.png) 
+</center>
+
+A view of all the currently running apps, along with their version and description. 
+Double clicking an app will launch the documentation page for that app.
+
+
+### Current Environment
+
+<center>
+![screenshot](images/about3.png) 
+</center>
+
+A view of the currently loaded environment file and engine. This can be useful for debugging purposes.
