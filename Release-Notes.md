@@ -4,6 +4,9 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.1.2
+Now works on all engines. Updated to use new Tank QT methods.
+
+# v0.1.2
 Migrated the app to use a shared UI widget framework.
 
 * Added Version Constraints to the info manifest file
@@ -14,4 +17,6 @@ Updated to support automatic reload. Added a reload button that reloads all apps
 
 # v0.1.0
 Initial version.
+
+
 
