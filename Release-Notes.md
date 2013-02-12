@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.5
+Fixed a minor bug preventing the file system dialog to open.
+
 # v0.1.4
 Now uses new methods for resolving file system paths.
 
@@ -23,6 +26,8 @@ Updated to support automatic reload. Added a reload button that reloads all apps
 
 # v0.1.0
 Initial version.
+
+
 
 
 
