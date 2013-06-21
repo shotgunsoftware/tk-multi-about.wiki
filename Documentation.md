@@ -7,10 +7,10 @@ current environment. You can find it on the Context Menu:
 
 
 ### Reload all apps
-There is a handy button this app that reloads the entire environment. This is useful if you are doing development and have made some code changes you want to try out! No need to restart maya or nuke, just hit the reload button!
+There is a handy button this app that reloads the entire environment. This is useful if you are doing development and have made some code changes you want to try out! No need to restart Maya or Nuke, just hit the reload button!
 
 
-In addition to the reaload feature, this apps shows a breakdown 
+In addition to the reload feature, this apps shows a breakdown 
 of your current work area and all the apps that are currently loaded.
 
 Three separate views exist:
