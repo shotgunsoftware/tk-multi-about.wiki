@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.15
+Fixed bug stopping documentation links working when running in PyQt
+
 # v0.1.14
 Updated to use the latest version of the widget framework (0.1.20)
 
@@ -57,6 +60,8 @@ Updated to support automatic reload. Added a reload button that reloads all apps
 
 # v0.1.0
 Initial version.
+
+
 
 
 
