@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.18
+Updated to use the latest version of the Widget Framework.
+
+*Details:*
+This resolves a known issue causing thumbnail downloads to fail and in some cases
+crash when running this app in conjunction with a proxy server.
+
 # v0.1.17
 Double clicking on a pipeline step no longer attempts to load up a detail page in Shotgun.
 
@@ -66,6 +73,8 @@ Updated to support automatic reload. Added a reload button that reloads all apps
 
 # v0.1.0
 Initial version.
+
+
 
 
 
