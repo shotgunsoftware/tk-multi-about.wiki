@@ -6,11 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.2.1
 **2016-Dec-13**
 
-Without file system locations, hide Jump to ... button.
+Without file system locations, hide 'Jump to ...' button.
 
 *Details:*
 
-When there is no file system locations, hide the Jump to the File System button.
+When there is no file system locations, hide the 'Jump to the File System' button.
 
 
 # v0.2.0
