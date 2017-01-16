@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.2
+**2017-Jan-16**
+
+Updated to use open sans font.
+
 # v0.2.1
 **2016-Dec-13**
 
@@ -97,6 +102,8 @@ Updated to support automatic reload. Added a reload button that reloads all apps
 
 # v0.1.0
 Initial version.
+
+
 
 
 
