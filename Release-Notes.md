@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.2.2
 **2017-Jan-16**
 
-Updated to use open sans font.
+Updated to use open sans font 🎀
 
 # v0.2.1
 **2016-Dec-13**
