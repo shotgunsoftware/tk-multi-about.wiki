@@ -40,4 +40,4 @@ Double clicking an app will launch the documentation page for that app.
 ![screenshot](images/about3.png) 
 </center>
 
-A view of the currently loaded environment file and engine. This can be useful for debugging purposes.
+A view of the currently loaded environment file and engine. This can be useful for debugging purposes 🎀
