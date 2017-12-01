@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.7
+**2017-Dec-01**
+
+Updates the previous version's feature so that the URL displayed on the project context item, now points to the project detail page instead of just the root of the site.
+
 # v0.2.6
 **2017-Nov-27**
 
