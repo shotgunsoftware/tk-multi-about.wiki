@@ -5,6 +5,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v0.5.1
 **2024-Sep-9**
+
 Clean-up Azure flags and new build_resources.yml configuration.
 
 # v0.5.0
